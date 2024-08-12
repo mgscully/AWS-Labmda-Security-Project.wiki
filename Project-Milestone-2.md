@@ -5,5 +5,7 @@ https://app.diagrams.net/#G1P-vHQw137SZcOcu3pXr8ZSMMizVZ4F0J#%7B%22pageId%22%3A%
 
 # System Plan
 
-1. 
+1. Create a VPC with one public and one private subnet. 
+2. Create security groups limiting access to particular ports such as port 22 for SSH access for our IT department.
+3. 
 
