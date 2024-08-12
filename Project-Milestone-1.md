@@ -3,7 +3,7 @@ In this project, we aim to use AWS lambda functions to provide automated cloud s
 Relevant AWS Services: AWS lambda, Amazon Cloudwatch, AWS KMS, AWS security hub, AWS SNS
 
 References/Tutorials: 
-https://docs.aws.amazon.com/pdfs/lambda/latest/dg/lambda-dg.pdf#welcome (AWS lambda user guide) 
+https://docs.aws.amazon.com/pdfs/lambda/latest/dg/lambda-dg.pdf#welcome 
 https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GettingStarted.html
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/GetStartedWithS3.html
 https://docs.aws.amazon.com/sns/latest/dg/sns-getting-started.html
