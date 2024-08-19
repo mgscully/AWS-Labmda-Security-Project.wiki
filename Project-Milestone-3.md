@@ -19,6 +19,8 @@
 8.Created an S3 bucket to store patient data 
    -Downloaded sample patient data online and stored as an object in the bucket 
    -Created an access point for the VPC 
-![PNG image](https://github.com/user-attachments/assets/dc9cf1d9-f4a2-4c87-af80-f0e1838bc9e0)
+<img width="1286" alt="Screen Shot 2024-08-19 at 12 49 06 PM" src="https://github.com/user-attachments/assets/ba1d5a67-3c4a-49a5-9812-a8fffd64d842">
+
+
 
  
