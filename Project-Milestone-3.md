@@ -10,7 +10,7 @@
 <img width="631" alt="Screen Shot 2024-08-19 at 12 35 32 PM" src="https://github.com/user-attachments/assets/aa578a80-f0e5-40b3-9c16-b56456e26840">\
 4. Created a key pem for the hospital\
 <img width="529" alt="Screen Shot 2024-08-19 at 12 36 09 PM" src="https://github.com/user-attachments/assets/f1e0c20e-a39c-48f0-9eb4-0d75d7b4981d">\
-5. Created an instance for the web server on the public subnet with the public security group\
+5. Created an instance for the web server on the public subnet with the public security group. We created an instance for each department in the hospital\
 <img width="612" alt="Screen Shot 2024-08-19 at 12 36 54 PM" src="https://github.com/user-attachments/assets/573478e6-2d6e-4a0b-8819-6f8022aa9c9f">\
 6. Created an instance for the database on the private subnet with the private security group\
 <img width="597" alt="Screen Shot 2024-08-19 at 12 37 21 PM" src="https://github.com/user-attachments/assets/7dd0bcf2-40be-49da-8d16-4e34ebbbea1b">\
@@ -20,6 +20,14 @@
    -Downloaded sample patient data online and stored as an object in the bucket 
    -Created an access point for the VPC 
 <img width="1286" alt="Screen Shot 2024-08-19 at 12 49 06 PM" src="https://github.com/user-attachments/assets/ba1d5a67-3c4a-49a5-9812-a8fffd64d842">\
+
+## Task 2 
+Test 1: shows that you can ssh into the private subnet only from the public subnet (webserver)/
+<img width="1001" alt="Screen Shot 2024-08-19 at 12 55 24 PM" src="https://github.com/user-attachments/assets/ca377922-9ac7-4868-8568-03a555b3b03a">/
+Test 2: accessed the website successfully associated with our main webserver/ 
+<img width="880" alt="Screen Shot 2024-08-19 at 12 38 22 PM" src="https://github.com/user-attachments/assets/3fa5d439-2fdf-490b-be96-9e663688ed94">\
+Test 3: Verified that all the public web servers can communicate with each other (attached screenshot shows medical pinging billing)\
+<img width="1150" alt="Screen Shot 2024-08-19 at 1 04 28 PM" src="https://github.com/user-attachments/assets/b2827e1b-8ba6-4fe7-9293-e884d9332bf7">
 
 
 
