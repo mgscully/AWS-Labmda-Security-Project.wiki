@@ -5,18 +5,18 @@
 <img width="637" alt="Screen Shot 2024-08-19 at 12 34 46 PM" src="https://github.com/user-attachments/assets/4814a528-d06e-4329-8bed-b6f6b6773676">\
 3. Created two security groups\
    -First was a public security group that allows HTTP and HTTPS on ports 80 and 443 and ssh access to the IT department of the hospital\
-   -Second was a private security group that allows ssh access to the IT department and MYSQL access to the public security group 
+   -Second was a private security group that allows ssh access to the IT department and MYSQL access to the public security group\
 <img width="618" alt="Screen Shot 2024-08-19 at 12 35 13 PM" src="https://github.com/user-attachments/assets/c27a40f7-e83a-4367-9783-ed9a06c8c929">\
 <img width="631" alt="Screen Shot 2024-08-19 at 12 35 32 PM" src="https://github.com/user-attachments/assets/aa578a80-f0e5-40b3-9c16-b56456e26840">\
-4. Created a key pem for the hospital 
+4. Created a key pem for the hospital\
 <img width="529" alt="Screen Shot 2024-08-19 at 12 36 09 PM" src="https://github.com/user-attachments/assets/f1e0c20e-a39c-48f0-9eb4-0d75d7b4981d">\
-5. Created an instance for the web server on the public subnet with the public security group
+5. Created an instance for the web server on the public subnet with the public security group\
 <img width="612" alt="Screen Shot 2024-08-19 at 12 36 54 PM" src="https://github.com/user-attachments/assets/573478e6-2d6e-4a0b-8819-6f8022aa9c9f">\
-6. Created an instance for the database on the private subnet with the private security group 
+6. Created an instance for the database on the private subnet with the private security group\
 <img width="597" alt="Screen Shot 2024-08-19 at 12 37 21 PM" src="https://github.com/user-attachments/assets/7dd0bcf2-40be-49da-8d16-4e34ebbbea1b">\
-7. Created a simple website for the web server (for testing) 
+7. Created a simple website for the web server (for testing)\
 <img width="880" alt="Screen Shot 2024-08-19 at 12 38 22 PM" src="https://github.com/user-attachments/assets/3fa5d439-2fdf-490b-be96-9e663688ed94">\
-8.Created an S3 bucket to store patient data 
+8.Created an S3 bucket to store patient data\
    -Downloaded sample patient data online and stored as an object in the bucket 
    -Created an access point for the VPC 
 <img width="1286" alt="Screen Shot 2024-08-19 at 12 49 06 PM" src="https://github.com/user-attachments/assets/ba1d5a67-3c4a-49a5-9812-a8fffd64d842">\
