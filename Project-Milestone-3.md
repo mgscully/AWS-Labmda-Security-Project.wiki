@@ -1,9 +1,9 @@
 ## Task 1: 
 1. Created a VPC called "Hospital-VPC" 
-<img width="629" alt="Screen Shot 2024-08-19 at 12 33 59 PM" src="https://github.com/user-attachments/assets/370dbd6e-8741-459c-9fc2-86035332581b"> \
+<img width="629" alt="Screen Shot 2024-08-19 at 12 33 59 PM" src="https://github.com/user-attachments/assets/370dbd6e-8741-459c-9fc2-86035332581b"> \n
 2. Created a public subnet and a private subnet of the VPC 
-<img width="637" alt="Screen Shot 2024-08-19 at 12 34 46 PM" src="https://github.com/user-attachments/assets/4814a528-d06e-4329-8bed-b6f6b6773676">\
-3. Created two security groups\
+<img width="637" alt="Screen Shot 2024-08-19 at 12 34 46 PM" src="https://github.com/user-attachments/assets/4814a528-d06e-4329-8bed-b6f6b6773676">\n
+3. Created two security groups\n
    -First was a public security group that allows HTTP and HTTPS on ports 80 and 443 and ssh access to the IT department of the hospital\
    -Second was a private security group that allows ssh access to the IT department and MYSQL access to the public security group\
 <img width="618" alt="Screen Shot 2024-08-19 at 12 35 13 PM" src="https://github.com/user-attachments/assets/c27a40f7-e83a-4367-9783-ed9a06c8c929">\
