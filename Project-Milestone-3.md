@@ -17,9 +17,8 @@
 7. Created a simple website for the web server (for testing)\
 <img width="880" alt="Screen Shot 2024-08-19 at 12 38 22 PM" src="https://github.com/user-attachments/assets/3fa5d439-2fdf-490b-be96-9e663688ed94">\
 8.Created an S3 bucket to store patient data\
-   -Downloaded sample patient data online and stored as an object in the bucket 
-   -Created an access point for the VPC 
 <img width="1286" alt="Screen Shot 2024-08-19 at 12 49 06 PM" src="https://github.com/user-attachments/assets/ba1d5a67-3c4a-49a5-9812-a8fffd64d842">\
+9. Added a rule to the bucket to archive medical data into glacier after 1 year/
 
 ## Task 2 
 Test 1: shows that you can ssh into the private subnet only from the public subnet (webserver)/
@@ -28,6 +27,8 @@ Test 2: accessed the website successfully associated with our main webserver/
 <img width="880" alt="Screen Shot 2024-08-19 at 12 38 22 PM" src="https://github.com/user-attachments/assets/3fa5d439-2fdf-490b-be96-9e663688ed94">\
 Test 3: Verified that all the public web servers can communicate with each other (attached screenshot shows medical pinging billing)\
 <img width="1150" alt="Screen Shot 2024-08-19 at 1 04 28 PM" src="https://github.com/user-attachments/assets/b2827e1b-8ba6-4fe7-9293-e884d9332bf7">
+Test 4: successfully uploaded a folder of patient data to our S3 bucket/
+<img width="1109" alt="Screen Shot 2024-08-19 at 9 51 16 PM" src="https://github.com/user-attachments/assets/951c5084-89c1-45cd-b694-a3fc41990859">
 
 
 
