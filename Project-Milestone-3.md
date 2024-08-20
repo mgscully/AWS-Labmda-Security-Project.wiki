@@ -1,6 +1,6 @@
 ## Task 1: 
 1. Created a VPC called "Hospital-VPC" 
-<img width="629" alt="Screen Shot 2024-08-19 at 12 33 59 PM" src="https://github.com/user-attachments/assets/370dbd6e-8741-459c-9fc2-86035332581b"> \n
+<img width="629" alt="Screen Shot 2024-08-19 at 12 33 59 PM" src="https://github.com/user-attachments/assets/370dbd6e-8741-459c-9fc2-86035332581b"> '\n'
 2. Created a public subnet and a private subnet of the VPC 
 <img width="637" alt="Screen Shot 2024-08-19 at 12 34 46 PM" src="https://github.com/user-attachments/assets/4814a528-d06e-4329-8bed-b6f6b6773676">\n
 3. Created two security groups\n
