@@ -5,5 +5,7 @@ https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html
 
 https://repost.aws/knowledge-center/ec2-instance-access-s3-bucket (granting EC2 access to a S3 bucket). 
 
-https://www.youtube.com/watch?v=x-NIbygoq3M (lambda tutorial)
+https://www.youtube.com/watch?v=x-NIbygoq3M (lambda tutorial). 
+
+https://www.youtube.com/watch?v=3Ar1ABlD_Vs (lambda tutorial). 
 
