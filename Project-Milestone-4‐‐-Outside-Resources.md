@@ -9,5 +9,9 @@ https://www.youtube.com/watch?v=x-NIbygoq3M (lambda tutorial).
 
 https://www.youtube.com/watch?v=3Ar1ABlD_Vs (lambda tutorial). 
 
-https://www.youtube.com/watch?v=jOLgUjcTFEI (tutorial to integrate lambda with a mysql database). 
+https://www.youtube.com/watch?v=jOLgUjcTFEI (tutorial to integrate lambda with a mysql database).  
+
+https://aws.amazon.com/blogs/security/how-to-monitor-and-visualize-failed-ssh-access-attempts-to-amazon-ec2-linux-instances/ (aws tutorial to create lambda functions tracking ssh attempts). 
+
+https://www.youtube.com/watch?v=z_JgH1KDFmU (tutorial using cloudwatch to monitor failed ssh attempts)
 
