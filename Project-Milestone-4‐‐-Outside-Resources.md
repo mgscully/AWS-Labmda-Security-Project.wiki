@@ -15,3 +15,5 @@ https://aws.amazon.com/blogs/security/how-to-monitor-and-visualize-failed-ssh-ac
 
 https://www.youtube.com/watch?v=z_JgH1KDFmU (tutorial using cloudwatch to monitor failed ssh attempts)
 
+https://leemahcloud.hashnode.dev/monitor-amazon-cloudwatch-security-logs-for-failed-ssh-attempts (tutorial to create a lambda function to track failed ssh attempts)
+
