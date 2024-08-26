@@ -1,6 +1,9 @@
 1. Created wiki pages to document different aspects of milestone 4
-2. Added a bucket policy to the s3 bucket storing patient data. 
+2. Added a bucket policy to the s3 bucket storing archived patient data. 
    **currently struggling because I am getting an error that I do not have permission to create IAM roles
-3. Created a bastion host to allow our departments to ssh into the private database subnet and edit the database using SQL. 
-4. created a NAT to allow the private database to download MYSQL-- created an elastic IP address for my account to create the NAT. 
-
+3. Created a bastion host to allow our specific departments to ssh into the public subnet and from the bastion they can edit the database using SQL. (the database's security group allows traffic from the bastion only on port 3306).  (eventually decided this is 
+4. Created a mariadb database attached to the database server  (we had to delete our amazon linux database and create a redhat instance and use mariadb) 
+5. Created a database called "patient_records" and in that database created two tables: "medical_data" which stores patient IDS and relevant medical information about the patient like height, weight, allergies, etc.. and "billing_information" which stores patient IDS and information related to their billing. 
+5. granted appropriate privileges on the database for each department (medical has all privileges on "medical_data", billing has all privileges on "billing_information", admin has view privileges on "billing_information", records has view privileges on "billing_information" and "mediclal_data", were are saying IT is us-- the root user). 
+6. downloaded cloudwatch onto the bastion instance. 
+7. 
