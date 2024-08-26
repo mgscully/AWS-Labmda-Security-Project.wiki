@@ -14,3 +14,8 @@
 (image above shows that medical account can only see medical records, not billing records)
 
 7. downloaded cloudwatch onto the bastion instance and started running it 
+
+8. Used the cloudwatch agent configuration wizard to create the following config.json and validated it and began running it as seen below
+<img width="1440" alt="Cloudwatch configuration wizard" src="https://github.com/user-attachments/assets/6d2ae3c2-5741-4dd5-9334-8df0fd1d487e">
+<img width="783" alt="ValidConfig" src="https://github.com/user-attachments/assets/21149e0a-694d-4c3b-9ab2-ed1075bc5200">
+
