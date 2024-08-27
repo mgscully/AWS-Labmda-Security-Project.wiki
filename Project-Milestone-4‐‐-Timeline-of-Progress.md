@@ -20,6 +20,10 @@
 <img width="1440" alt="Cloudwatch configuration wizard" src="https://github.com/user-attachments/assets/6d2ae3c2-5741-4dd5-9334-8df0fd1d487e">
 <img width="783" alt="ValidConfig" src="https://github.com/user-attachments/assets/21149e0a-694d-4c3b-9ab2-ed1075bc5200">
 
+9. Changed IAM permission on our bastion host so that the cloudwatch configuration effectively logs ssh attempt to AWS management console. 
+<img width="1102" alt="secure log group" src="https://github.com/user-attachments/assets/1f6e224f-8bd6-4793-964f-4df51cc17377">
+
+
 9. Created an SNS Topic "AlarmTopicNotification" and subscribed to it with Jake's email
 <img width="1437" alt="SNS_subscription" src="https://github.com/user-attachments/assets/ca216904-d6ad-42b8-86b0-c3a336b37ff8">
 <img width="967" alt="Screen Shot 2024-08-26 at 5 35 45 PM" src="https://github.com/user-attachments/assets/18d4b705-98d8-4b24-b9ae-6ff367522f40">
