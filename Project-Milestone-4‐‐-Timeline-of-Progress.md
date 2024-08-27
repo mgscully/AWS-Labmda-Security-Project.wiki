@@ -1,6 +1,7 @@
 1. Created wiki pages to document different aspects of milestone 4
 2. Added a bucket policy to the s3 bucket storing archived patient data. 
-   **currently struggling because I am getting an error that I do not have permission to create IAM roles
+   **currently struggling because I am getting an error that I do not have permission to create IAM roles. 
+   **decided that rather than using an S3 bucket, we should use a MYSQL database on our private database server
 3. Created a bastion host to allow our specific departments to ssh into the public subnet and from the bastion they can edit the database using SQL. (the database's security group allows traffic from the bastion only on port 3306).  (eventually decided this is 
 4. Created a mariadb database attached to the database server  (we had to delete our amazon linux database and create a redhat instance and use mariadb) 
 
