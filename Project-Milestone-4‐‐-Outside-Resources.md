@@ -1,4 +1,6 @@
 ## Works cited:  
+https://github.com/linuxacademy/content-lambda-boto3/blob/master/Security/Responding-to-Invalid-SSH-Logins/README.md
+
 https://aws.amazon.com/blogs/security/how-get-started-security-response-automation-aws/ (aws tutorial on security response automation). 
 
 https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html (summary of hipaa security rules). 
