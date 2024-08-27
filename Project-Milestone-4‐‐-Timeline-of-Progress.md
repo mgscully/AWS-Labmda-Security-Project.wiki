@@ -24,6 +24,6 @@
 <img width="1102" alt="secure log group" src="https://github.com/user-attachments/assets/1f6e224f-8bd6-4793-964f-4df51cc17377">
 
 
-9. Created an SNS Topic "AlarmTopicNotification" and subscribed to it with Jake's email
+10. Created an SNS Topic "AlarmTopicNotification" and subscribed to it with Jake's email
 <img width="1437" alt="SNS_subscription" src="https://github.com/user-attachments/assets/ca216904-d6ad-42b8-86b0-c3a336b37ff8">
 <img width="967" alt="Screen Shot 2024-08-26 at 5 35 45 PM" src="https://github.com/user-attachments/assets/18d4b705-98d8-4b24-b9ae-6ff367522f40">
