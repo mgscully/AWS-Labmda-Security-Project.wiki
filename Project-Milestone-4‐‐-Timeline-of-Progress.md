@@ -41,8 +41,12 @@
 14. Subscribed to the SNS topic we created earlier and tested more bad ssh attempts, resulting in the alarm triggering and sending Jake an email
 <img width="1435" alt="Screen Shot 2024-08-26 at 10 37 07 PM" src="https://github.com/user-attachments/assets/ccfcb72b-d833-4fa4-841b-89464e91be27">. 
 
-15. Created a Lambda function in AWS management console to respond to the abnormal activity on the bastion server. 
-<img width="1209" alt="createdLambda" src="https://github.com/user-attachments/assets/04031007-d667-43e7-afcd-36fcb04e05ba">
+15. Created a Lambda function called "abnormalSSHResponse" in AWS management console to respond to the abnormal activity on the bastion server. 
+<img width="1209" alt="createdLambda" src="https://github.com/user-attachments/assets/04031007-d667-43e7-afcd-36fcb04e05ba">. 
+
+16. Attached the lambda function to our alarm. 
+<img width="1068" alt="addedLambda" src="https://github.com/user-attachments/assets/41e5606f-7f27-491d-bc58-6951dcce10d9">
+
 
 
 
