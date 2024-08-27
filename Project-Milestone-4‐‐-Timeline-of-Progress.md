@@ -27,3 +27,17 @@
 10. Created an SNS Topic "AlarmTopicNotification" and subscribed to it with Jake's email
 <img width="1437" alt="SNS_subscription" src="https://github.com/user-attachments/assets/ca216904-d6ad-42b8-86b0-c3a336b37ff8">
 <img width="967" alt="Screen Shot 2024-08-26 at 5 35 45 PM" src="https://github.com/user-attachments/assets/18d4b705-98d8-4b24-b9ae-6ff367522f40">
+
+11. Attempted a "bad" ssh into the bastion to see if it was properly logged so we could determine how to configure our filter
+<img width="877" alt="ExampleBadSSH" src="https://github.com/user-attachments/assets/fb1c094c-3b74-44be-a340-d7a3b37b1d16">
+
+12. Created a filter based on this alert and tested to make sure it matched
+<img width="1433" alt="FilterWorks" src="https://github.com/user-attachments/assets/3da9d49b-5876-486b-b69a-29f8ae5859a4">
+
+13. Created a cloudwatch alarm with our SSH metric filter to trigger when more than two logs matched the filter within a minute
+<img width="906" alt="AlarmName" src="https://github.com/user-attachments/assets/fe1e99f1-18a9-4f8e-94db-3901aebbb23d">
+<img width="946" alt="AlarmGraph" src="https://github.com/user-attachments/assets/27839a6d-6e9a-442a-a59e-483cd5dea272">
+
+14. Subscribed to the SNS topic we created earlier and tested more bad ssh attempts, resulting in the alarm triggering and sending Jake an email
+<img width="1435" alt="Screen Shot 2024-08-26 at 10 37 07 PM" src="https://github.com/user-attachments/assets/ccfcb72b-d833-4fa4-841b-89464e91be27">
+
