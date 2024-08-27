@@ -1,4 +1,4 @@
-Welcome to the AWS-Labmda-Security-Project wiki!  
+Welcome to the AWS-Automated-Security-Project wiki!  
 Table of contents:  
 Project milestone 1: identifies cloudsecurity feature topic and creates project site
 
