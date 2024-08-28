@@ -57,7 +57,13 @@
 
 20. Adjusted maximum run time in lambda function configuration because it consistently timed out. 
 
-21. Tested lambda function to make sure it both sent the message and stopped the instance
+21. Tested lambda function to make sure it both sent the message and stopped the instance. 
+
+Stopped bastion instance:
+<img width="1229" alt="stopped bastion" src="https://github.com/user-attachments/assets/eede441a-65da-4264-8c40-8bff42c1062c">
+
+Received slack message: 
+<img width="1207" alt="slack message" src="https://github.com/user-attachments/assets/8381c3d1-1d5d-4216-8437-1cb688d059a2">
 
 
 
