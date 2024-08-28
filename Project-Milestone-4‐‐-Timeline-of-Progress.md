@@ -45,7 +45,17 @@
 <img width="1209" alt="createdLambda" src="https://github.com/user-attachments/assets/04031007-d667-43e7-afcd-36fcb04e05ba">. 
 
 16. Attached the lambda function to our alarm. 
-<img width="1068" alt="addedLambda" src="https://github.com/user-attachments/assets/41e5606f-7f27-491d-bc58-6951dcce10d9">
+<img width="1068" alt="addedLambda" src="https://github.com/user-attachments/assets/41e5606f-7f27-491d-bc58-6951dcce10d9">  
+
+17. Created a slack channel for the hospital project. 
+
+18. Used web app on slack to create a webhook url to allow my lambda function to initiate messages via slack
+
+19. Wrote lambda function (included in code section of git repo) 
+
+20. Adjusted maximum run time in lambda function configuration because it consistently timed out. 
+
+21. Tested lambda function to make sure it both sent the message and stopped the instance
 
 
 
