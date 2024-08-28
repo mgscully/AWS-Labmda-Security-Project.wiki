@@ -19,3 +19,14 @@ https://www.youtube.com/watch?v=z_JgH1KDFmU (tutorial using cloudwatch to monito
 
 https://leemahcloud.hashnode.dev/monitor-amazon-cloudwatch-security-logs-for-failed-ssh-attempts (tutorial to create a lambda function to track failed ssh attempts)
 
+https://github.com/linuxacademy/content-lambda-boto3 (tutorial on using lambda to stop ec2 instances) 
+
+https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ConsoleAlarms.html (creating a cloudwatch alarm) 
+
+https://www.youtube.com/watch?v=dejZo4SWX7Y (pushing ec2 logs to cloudwatch) 
+
+https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html (lambda tutorial) 
+
+
+
+
