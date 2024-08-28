@@ -5,3 +5,5 @@ The project mimics the network environment of a hospital and implements security
 - We created a metric filter that found alerts for invalid ssh attempts
 - We created an alarm that triggers when >= 2 logs match the filter within a minute
 - We subscribed to an SNS topic that emails Jake when the alarm goes off
+- Created a lambda function that triggers stopping the bastion host and sending a slack message to the hospital's administrative slack
+- Attached the lambda function to the cloudwatch alarm
