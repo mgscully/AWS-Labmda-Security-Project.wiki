@@ -27,6 +27,10 @@ https://www.youtube.com/watch?v=dejZo4SWX7Y (pushing ec2 logs to cloudwatch)
 
 https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html (lambda tutorial) 
 
+https://tutorialsdojo.com/lambda-function-url/ (integrating slack with lambda) 
+
+https://dev.to/josuebustos/post-messages-to-slack-using-aws-lambda-function-urls-5f2a (integrating slack with lambda)
+
 
 
 
