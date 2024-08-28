@@ -4,4 +4,11 @@ Blocked invalid user from sshing into bastion host:
 <img width="669" alt="Screen Shot 2024-08-27 at 2 51 09 PM" src="https://github.com/user-attachments/assets/3f8ee2f2-c16c-4d78-bc44-07be41b98f04"> 
 
 Received email from SNS:
-<img width="1439" alt="Screen Shot 2024-08-27 at 5 26 32 PM" src="https://github.com/user-attachments/assets/30200c69-93a5-4cdf-be4d-4eb5a475dae9">
+<img width="1439" alt="Screen Shot 2024-08-27 at 5 26 32 PM" src="https://github.com/user-attachments/assets/30200c69-93a5-4cdf-be4d-4eb5a475dae9">   
+
+Stopped bastion instance:
+<img width="1229" alt="stopped bastion" src="https://github.com/user-attachments/assets/eede441a-65da-4264-8c40-8bff42c1062c">
+
+Received slack message: 
+<img width="1207" alt="slack message" src="https://github.com/user-attachments/assets/8381c3d1-1d5d-4216-8437-1cb688d059a2">
+ 
