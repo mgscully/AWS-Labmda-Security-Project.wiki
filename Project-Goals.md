@@ -1,4 +1,4 @@
-In this project, we aim to use AWS lambda functions to provide automated cloud security services. We plan to generate automatic security alerts upon suspicious activity and send those alerts to all relevant personnel in the company. Additionally, we hope to create both private and public EC2 instances where we can run a database server and web server respectively, storing encrypted data monitored by Cloudwatch.
+In this project, we aim to use AWS lambda functions, cloudwatch, and SNS to provide automated cloud security services. We plan to generate automatic security alerts upon suspicious activity and send those alerts to all relevant personnel in the company. Additionally, we hope to create both private and public EC2 instances where we can run a database server and web server respectively, storing encrypted data monitored by Cloudwatch.
 
 Relevant AWS Services: AWS lambda, Amazon Cloudwatch, AWS KMS, AWS security hub, AWS SNS
 
