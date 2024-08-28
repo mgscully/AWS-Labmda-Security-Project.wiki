@@ -51,6 +51,8 @@
 
 18. Used web app on slack to create a webhook url to allow my lambda function to initiate messages via slack
 
+<img width="269" alt="Screen Shot 2024-08-27 at 9 38 52 PM" src="https://github.com/user-attachments/assets/b02621f7-802b-44af-8747-2212e517bb66">
+
 19. Wrote lambda function (included in code section of git repo) 
 
 20. Adjusted maximum run time in lambda function configuration because it consistently timed out. 
