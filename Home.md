@@ -12,5 +12,7 @@ Project milestone 4 timeline of progress: contains a chronological list of the s
 
 Project Overview: overview of our cloud environment and security feature. 
 
+Project summary: detailed description of our solution.  
+
 Reflection Troubleshooting: explanation and reflection on the difficulties we encountered during this project
 
